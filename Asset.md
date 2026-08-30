@@ -18,3 +18,4 @@ Free:
 Animation
 * https://www.fab.com/listings/64c53af0-dcb7-4483-9d65-5cbc84bd9a93 - MoCap Online Free Animation Pack | UNREAL 3D Character Animations for FAB Market
 * https://www.fab.com/listings/b195889b-1446-4a3b-8e46-1f5b38b04369 - Free Ladder Animation Set
+* https://www.fab.com/listings/481ef75b-892b-424f-a213-f1cc058c9c19 - Free Animation Library
